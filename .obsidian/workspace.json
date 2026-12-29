@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "履修状況.md",
+                "file": "映画入門/第1回 ショットと演出.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "履修状況"
+              "title": "第1回 ショットと演出"
             }
           }
         ]
@@ -164,7 +164,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "履修状況.md",
+                "file": "映画入門/第1回 ショットと演出.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -204,9 +204,17 @@
   },
   "active": "72371913c54e05d3",
   "lastOpenFiles": [
-    "無題のファイル.md",
+    "映画入門/課題/第1回 映画学 課題.md",
+    "映画入門/第1回 ショットと演出.md",
+    "映画入門/課題.md",
+    "記号論理学入門/課題/第1回 課題.md",
+    "映画入門/課題",
+    "記号論理学入門/第1回 日常言語の形式化と真理表.md",
+    "記号論理学入門/課題",
     "記号論理学入門/記号論理学入門 教科書.md",
+    "映画入門",
     "履修状況.md",
+    "無題のファイル.md",
     "記号論理学入門/無題のフォルダ",
     "記号論理学入門",
     "ようこそ.md"
