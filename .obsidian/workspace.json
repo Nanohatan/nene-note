@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "映画入門/第1回 ショットと演出.md",
+                "file": "記号論理学入門/第1回 日常言語の形式化と真理表.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "第1回 ショットと演出"
+              "title": "第1回 日常言語の形式化と真理表"
             }
           }
         ]
@@ -164,7 +164,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "映画入門/第1回 ショットと演出.md",
+                "file": "記号論理学入門/第1回 日常言語の形式化と真理表.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -202,14 +202,14 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "72371913c54e05d3",
+  "active": "2b7aaaf02fbdefe5",
   "lastOpenFiles": [
-    "映画入門/課題/第1回 映画学 課題.md",
     "映画入門/第1回 ショットと演出.md",
+    "記号論理学入門/第1回 日常言語の形式化と真理表.md",
+    "映画入門/課題/第1回 映画学 課題.md",
     "映画入門/課題.md",
     "記号論理学入門/課題/第1回 課題.md",
     "映画入門/課題",
-    "記号論理学入門/第1回 日常言語の形式化と真理表.md",
     "記号論理学入門/課題",
     "記号論理学入門/記号論理学入門 教科書.md",
     "映画入門",
